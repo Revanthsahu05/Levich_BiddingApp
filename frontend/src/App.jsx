@@ -4,7 +4,7 @@ import AuctionCard from './components/AuctionCard';
 import { Toaster, toast } from 'react-hot-toast';
 
 
-const SOCKET_URL = 'http://localhost:5000';
+const SOCKET_URL = 'https://levich-biddingapp-4.onrender.com';
 
 function App() {
   const [items, setItems] = useState([]);
